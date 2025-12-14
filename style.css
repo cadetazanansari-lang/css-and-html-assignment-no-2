@@ -1,0 +1,45 @@
+h1{font-size: 10ch;
+    font-style: italic;
+    text-decoration: underline;
+    text-align: center;
+    text-transform: uppercase;
+    color: brown
+}
+    
+p{
+    text-transform: capitalize;
+    font-style: oblique;
+    font-weight: lighter;
+    font-family:'Times New Roman', Times, serif;
+    /* font-family: 'Times New Roman', Times, serif; */
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    /* font-family: 'Courier New', Courier, monospace; */
+/* -ms-text-size-adjust: auto */
+font-size: 1cm
+
+}
+table{
+font-size: 1cm;
+color: black;
+font-style: oblique;
+text-transform: capitalize;
+text-align:center ;
+}
+h2{
+ font-size: 1cm;
+color: black;
+font-style: oblique;
+text-transform: capitalize;
+text-decoration: underline;
+text-align:center ;
+ 
+}
+h3 a{
+ 
+font-size: 1cm;
+color: brown;
+font-style: oblique;
+text-transform: capitalize;
+text-align:center ;
+text-decoration: none;
+}
